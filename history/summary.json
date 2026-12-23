@@ -4,19 +4,19 @@
     "url": "https://manuspectrum.huma-num.fr/",
     "icon": "https://manuspectrum.huma-num.fr/static/favicons/favicon.ico",
     "slug": "website",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "98.83%",
-    "uptimeWeek": "99.83%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.98%",
-    "time": 1853,
-    "timeDay": 2035,
-    "timeWeek": 1888,
-    "timeMonth": 1828,
-    "timeYear": 1853,
+    "status": "up",
+    "uptime": "99.43%",
+    "uptimeDay": "69.17%",
+    "uptimeWeek": "95.60%",
+    "uptimeMonth": "98.99%",
+    "uptimeYear": "99.43%",
+    "time": 1861,
+    "timeDay": 2181,
+    "timeWeek": 1921,
+    "timeMonth": 1842,
+    "timeYear": 1861,
     "dailyMinutesDown": {
-      "2026-12-23": 17
+      "2026-12-23": 444
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://manuspectrum.huma-num.fr/healthz",
     "icon": "https://manuspectrum.huma-num.fr/static/favicons/favicon.ico",
     "slug": "healthz",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "99.17%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.98%",
-    "time": 527,
-    "timeDay": 660,
-    "timeWeek": 579,
-    "timeMonth": 549,
-    "timeYear": 527,
+    "status": "up",
+    "uptime": "99.44%",
+    "uptimeDay": "69.51%",
+    "uptimeWeek": "95.64%",
+    "uptimeMonth": "99.00%",
+    "uptimeYear": "99.44%",
+    "time": 529,
+    "timeDay": 661,
+    "timeWeek": 565,
+    "timeMonth": 552,
+    "timeYear": 529,
     "dailyMinutesDown": {
-      "2026-12-23": 12
+      "2026-12-23": 439
     }
   },
   {
@@ -44,19 +44,19 @@
     "url": "manuspectrum.huma-num.fr",
     "icon": "https://manuspectrum.huma-num.fr/static/favicons/favicon.ico",
     "slug": "tls",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "status": "up",
+    "uptime": "99.44%",
+    "uptimeDay": "69.98%",
+    "uptimeWeek": "95.71%",
+    "uptimeMonth": "99.01%",
+    "uptimeYear": "99.44%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 5
+      "2026-12-23": 432
     }
   },
   {
@@ -64,17 +64,19 @@
     "url": "https://manuspectrum.huma-num.fr/iiifserver/iiif/2/Map_data-Ms59-f42-deconv-K-lim255.tif/info.json",
     "icon": "https://manuspectrum.huma-num.fr/static/favicons/favicon.ico",
     "slug": "iiif",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 540,
-    "timeDay": 753,
-    "timeWeek": 559,
-    "timeMonth": 530,
-    "timeYear": 540,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "99.45%",
+    "uptimeDay": "70.32%",
+    "uptimeWeek": "95.76%",
+    "uptimeMonth": "99.02%",
+    "uptimeYear": "99.45%",
+    "time": 544,
+    "timeDay": 769,
+    "timeWeek": 599,
+    "timeMonth": 538,
+    "timeYear": 544,
+    "dailyMinutesDown": {
+      "2026-12-23": 427
+    }
   }
 ]
